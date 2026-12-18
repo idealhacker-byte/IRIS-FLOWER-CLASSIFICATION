@@ -1,9 +1,6 @@
-================================================================================
               IRIS FLOWER CLASSIFICATION PROJECT - SUMMARY
-================================================================================
 
 PROJECT OVERVIEW
-================================================================================
 This is a complete machine learning project that demonstrates:
 ✓ Data loading and preprocessing
 ✓ Model training with multiple algorithms
@@ -12,7 +9,6 @@ This is a complete machine learning project that demonstrates:
 ✓ Data visualization
 
 CONTENTS OF iris_project.zip
-================================================================================
 
 1. MAIN ENTRY POINT
    └── main.py (Interactive menu-driven interface)
